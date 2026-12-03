@@ -1,10 +1,24 @@
-# Portfólio
+# Portfólio Pessoal
 
-## 🚧 Status
-Não finalizado
+## Status do Projeto
+Em desenvolvimento.
 
-## ✨ Sobre
-Este portfólio foi criado para reunir, em um único espaço, minha trajetória como estudante de Ciência da Computação, minhas experiências com desenvolvimento de software, liderança, gestão de produtos e projetos acadêmicos e profissionais.  
+## Sobre o Projeto
 
-## 🌺 Autora
-`Ane Madjarian`
+Este repositório reúne o desenvolvimento do meu portfólio pessoal, criado com o objetivo de apresentar minha trajetória acadêmica e profissional na área de Ciência da Computação.
+
+O espaço centraliza projetos, experiências e conhecimentos adquiridos ao longo da minha formação, abrangendo desenvolvimento de software, tecnologia, gestão de produtos, liderança e participação em iniciativas acadêmicas e profissionais.
+
+Além de apresentar meus trabalhos, o portfólio representa minha evolução contínua como profissional de tecnologia.
+
+## Autora
+
+**Ane Madjarian**
+
+Estudante de Ciência da Computação na Pontifícia Universidade Católica de Minas Gerais (PUC Minas).
+
+[GitHub](https://github.com/anemadjarian)
+
+---
+
+*Em constante evolução, assim como minha trajetória na tecnologia.*
